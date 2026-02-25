@@ -3,31 +3,43 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Thanh Tai</title>
+	<title></title>
+	<style>
+		h1{color: red; text-align: center;}
+		h2{color: blue;}
+		a:hover{color: red; background-color: cyan;}
+		h2 +p{color: red;}
+		nav{text-align: right;}
+		li{display: inline; border: 1px solid blue; padding: 5px; background-color: lime;}
+		#P1{}
+		#P2{}
+		.HTML:hover +.HTML-img{display: block;}
+		.CSS:hover +.CSS-img{display: block;}
+		img{display: none;}
+		.img:active + img{display: block;}
+	</style>
 </head>
 <body>
-<h2>ĐĂNG KÝ MÔN THI TỐT NGHIỆP 2025</h2>
-<form>
-	<fieldset>
-		<p><label for="hoten">Họ và tên:</label> <input type="text" id="hoten"></p>
-		<p><label for="cccd">CCCD:</label> <input type="text" id="cccd"maxlength="12"></p>
-		<p><label for="ngsinh">Ngày sinh:</label> <input type="date" id="ngsinh"></p>
-		<p><label for="gt2">Giới tính:</label> 
-			<input type="radio" id="gt2" name="gioitinh"> Nam 
-			<input type="radio" id="gt2" name="gioitinh"> Nữ </p>
-		<p>Môn thi:<br>
-			<input type="checkbox">Toán
-			<input type="checkbox">Văn
-			<input type="checkbox">Ngoại ngữ
-		</p>
-		<p>Tổ hợp:
-			<select id="tohop" name="tohop">
-				<option value="Khoa học tự nhiên">Khoa học tự nhiên</option>
-				<option value="Khoa học xã hội">Khoa học xã hội</option>
-				<option value="Văn hóa xã hội">Văn hóa xã hội</option>
-			</select></p>
-		<p><input type="submit" value="GỞI THÔNG TIN"></p>
-	</fieldset>
-</form>
+<h1>Giới thiệu HTML và CSS</h1>
+<nav>
+	<ul>
+		<li><a href="#P1">Giới thiệu HTML</a></li>
+		<li><a href="#P2">Giới thiệu CSS</a></li>
+</ul>
+</nav>
+<h2>HTML là gì</h2>
+<p>HTML - tên viết tắt của HyperText Markup Language, ngôn ngữ đánh Đánh dấu siêu văn bản là ngôn ngữ đặc biệt dùng để thiết kế nội dung cốt trang web và được thể hiện bằng trình duyệt.</p>
+<p>Cấu trúc mỗi tệp HTML là một cấu trúc dạng cây của các phần tử HTML</p>
+<p class="HTML" >Xem logo của HTML</p>
+<img src="">
+<p>Link xem thêm chi tiết về HTML tại đây (<a href="https://en.wikipedia.org/wiki/HTML">https://en.wikipedia.org/wiki/HTML</a>)</p>
+<p>Link xem và tự học HTML tại đây (<a href="https://www.w3schools.com/html/default.as">https://www.w3schools.com/html/default.asp)</a></p>
+<h2>CSS là gì</h2>
+<p>CSS là ngôn ngữ định dạng đặc biệt được dùng để mô tả cách thể hiện của văn bản HTML trong trang web.<br>
+Mỗi định dạng CSS đều có dạng chuẩn là bộ chọn {thuộc tính: giá trị}</p>
+<p class="CSS">Xem logo của CSS</p>
+<img src="">
+<p>Link xem thêm chi tiết về HTML tại đây (<a href="https://en.wikipedia.org/wiki/CSS">https://en.wikipedia.org/wiki/CSS)</a></p>
+<p>Link xem và tự học HTML tại đây (<a href="https://www.w3schools.com/css/default.asp">https://www.w3schools.com/css/default.asp)</a></p>
 </body>
 </html>
