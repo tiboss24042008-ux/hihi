@@ -13,8 +13,8 @@
 		li{display: inline; border: 1px solid blue; padding: 5px; background-color: lime;}
 		#P1{}
 		#P2{}
-		.HTML:hover +.HTML-img{display: block;}
-		.CSS:hover +.CSS-img{display: block;}
+		.HTML:active +.HTML-img{display: block;}
+		.CSS:active +.CSS-img{display: block;}
 		img{display: none;}
 		.img:active + img{display: block;}
 	</style>
@@ -43,3 +43,4 @@ Mỗi định dạng CSS đều có dạng chuẩn là bộ chọn {thuộc tín
 <p>Link xem và tự học HTML tại đây (<a href="https://www.w3schools.com/css/default.asp">https://www.w3schools.com/css/default.asp)</a></p>
 </body>
 </html>
+
